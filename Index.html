@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>LOADBACK</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:white;font-family:Arial,sans-serif}
+header{padding:20px;background:#19263b;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:27px;font-weight:bold}
+.logo span{color:#39d6ae}
+main{padding:25px 18px;text-align:center}
+h1{font-size:32px}
+p{color:#bdc9d9;line-height:1.6}
+button{width:100%;padding:15px;margin:10px 0;border:0;border-radius:10px;background:#25b88a;color:white;font-size:17px;font-weight:bold}
+.secondary{background:transparent;border:1px solid #25b88a}
+input,select{width:100%;padding:15px;margin:9px 0;border-radius:9px;border:1px solid #52627a;background:#1b2940;color:white;font-size:16px}
+.card{margin-top:25px;padding:25px 15px;border:1px solid #52627a;border-radius:14px;background:#1b2940}
+footer{text-align:center;padding:25px;color:#9ba8ba}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">LOAD<span>BACK</span></div>
+<div>🇮🇳 INDIA</div>
+</header>
+<main>
+<h1>Welcome to LOADBACK</h1>
+<p>Connecting People, Services and Transport Across India.</p>
+
+<button onclick="login()">LOGIN</button>
+<button class="secondary" onclick="register()">CREATE ACCOUNT</button>
+
+<div id="account"></div>
+
+<div class="card">
+<h2>🇮🇳 INDIA MAP</h2>
+<p>Explore India with LOADBACK.</p>
+<p>Map integration coming soon.</p>
+</div>
+
+<div class="card">
+<h2>Our Services</h2>
+<p>🚗 Transport</p>
+<p>📍 Location Services</p>
+<p>🤝 Connect People</p>
+</div>
+</main>
+<footer>© 2026 LOADBACK</footer>
+
+<script>
+function login(){
+document.getElementById("account").innerHTML=`
+<div class="card">
+<h2>Login</h2>
+<input type="email" placeholder="Email address">
+<input type="password" placeholder="Password">
+<button onclick="alert('Login backend coming soon')">CONTINUE</button>
+</div>`;
+}
+function register(){
+document.getElementById("account").innerHTML=`
+<div class="card">
+<h2>Create Account</h2>
+<input type="text" placeholder="Full name">
+<input type="email" placeholder="Email address">
+<input type="tel" placeholder="Mobile number">
+<input type="password" placeholder="Create password">
+<button onclick="alert('Registration backend coming soon')">REGISTER</button>
+</div>`;
+}
+</script>
+</body>
+</html>
